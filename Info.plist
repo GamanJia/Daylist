@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>Daylist</string>
+  <key>CFBundleIdentifier</key><string>local.jiamac.Daylist</string>
+  <key>CFBundleName</key><string>Daylist</string>
+  <key>CFBundleDisplayName</key><string>今日待办</string>
+  <key>CFBundleIconFile</key><string>Daylist</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>CFBundleShortVersionString</key><string>1.1</string>
+  <key>NSRemindersFullAccessUsageDescription</key><string>今日待办需要读写 iCloud 提醒事项里的 Daylist 清单，让你能在 Mac、iPhone 和 iPad 上同步添加、编辑和完成待办。</string>
+  <key>NSRemindersUsageDescription</key><string>与 iCloud 提醒事项中的 Daylist 清单同步。</string>
+  <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>LSUIElement</key><true/>
+  <key>LSMinimumSystemVersion</key><string>26.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>

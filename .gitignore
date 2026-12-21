@@ -1,0 +1,15 @@
+.build/
+.DS_Store
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dSYM/
+
+# Keep local task exports and credentials off GitHub.
+tasks.json
+tasks-*.json
+.env
+.env.*
+*.p12
+*.mobileprovision
